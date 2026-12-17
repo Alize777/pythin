@@ -81,3 +81,210 @@ input:focus,select:focus{border-color:var(--rose-dark);box-shadow:0 0 0 3px #c99
 @keyframes appear{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
 @media(max-width:900px){.nav{gap:12px}.product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.filter-box{grid-template-columns:repeat(2,1fr)}.detail-layout{grid-template-columns:1fr}.detail-layout img{height:330px}}
 @media(max-width:600px){.container{width:min(100% - 26px,1160px)}.header-inner{padding:12px 0;flex-wrap:wrap}.logo{font-size:28px}.nav{order:3;width:100%;justify-content:space-between;gap:8px;font-size:11px}.header-actions .btn{padding:9px 12px;font-size:11px}.hero{min-height:360px;margin-top:18px}.hero-content{padding:28px}.hero h1{font-size:45px}.product-grid{grid-template-columns:1fr}.product-card img{height:230px}.filter-box{grid-template-columns:1fr 1fr}.filter-box .btn{grid-column:1/-1}.number-form{flex-wrap:wrap}.number-form input{max-width:calc(33.33% - 8px)}.number-form .btn{width:100%}.footer-inner{display:block}.footer-links{margin-top:20px}.auth-card{padding:25px 19px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.dashboard-grid{grid-template-columns:1fr}.detail-copy h1{font-size:42px}}
+
+/* =================================
+   RESPONSIVE FIX — FLAGMAN
+   Исправление отступов и адаптивности
+================================= */
+
+/* Общие настройки */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    overflow-x: hidden;
+}
+
+body {
+    width: 100%;
+    overflow-x: hidden;
+    overflow-wrap: break-word;
+}
+
+/* Исправление шрифтов */
+h1, h2, h3 {
+    font-family: 'Cormorant Garamond', serif;
+    overflow-wrap: break-word;
+}
+
+/* Основные контейнеры */
+.container {
+    width: calc(100% - 48px);
+    max-width: 1160px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Заголовки и текст */
+.section-heading {
+    padding-left: 12px;
+    padding-right: 12px;
+}
+
+.section-heading h2 {
+    line-height: 1.2;
+    overflow-wrap: break-word;
+}
+
+p {
+    overflow-wrap: break-word;
+}
+
+/* Главный баннер */
+.hero-content {
+    width: 100%;
+    padding: clamp(24px, 5vw, 56px);
+}
+
+.hero h1 {
+    line-height: 1.1;
+    overflow-wrap: break-word;
+}
+
+/* Карточки */
+.product-info {
+    padding: 22px;
+}
+
+.product-info h3 {
+    line-height: 1.2;
+}
+
+/* Формы */
+.auth-card {
+    width: calc(100% - 32px);
+}
+
+input,
+select,
+button {
+    max-width: 100%;
+}
+
+/* Страница автомобиля */
+.detail-copy {
+    min-width: 0;
+}
+
+.detail-copy h1 {
+    overflow-wrap: break-word;
+}
+
+.detail-layout img {
+    max-width: 100%;
+}
+
+/* Планшеты */
+@media (max-width: 900px) {
+    .container {
+        width: calc(100% - 40px);
+    }
+
+    .section-heading h2 {
+        font-size: 36px;
+    }
+
+    .detail-layout {
+        gap: 24px;
+    }
+}
+
+/* Телефоны */
+@media (max-width: 600px) {
+
+    .container {
+        width: calc(100% - 30px);
+    }
+
+    .hero {
+        border-radius: 18px;
+        margin: 18px auto 32px;
+    }
+
+    .hero-content {
+        padding: 24px;
+    }
+
+    .hero h1 {
+        font-size: clamp(34px, 10vw, 45px);
+    }
+
+    .section-heading {
+        margin: 35px 0 22px;
+    }
+
+    .section-heading h2 {
+        font-size: 32px;
+    }
+
+    .section-heading p {
+        padding: 0 8px;
+    }
+
+    .product-info {
+        padding: 18px;
+    }
+
+    .product-info h3 {
+        font-size: 25px;
+    }
+
+    .auth-card {
+        padding: 24px 18px;
+        margin: 18px auto;
+    }
+
+    .auth-card h1 {
+        font-size: 34px;
+    }
+
+    .detail-layout {
+        padding: 16px;
+        gap: 20px;
+    }
+
+    .detail-layout img {
+        height: 250px;
+    }
+
+    .detail-copy h1 {
+        font-size: 36px;
+    }
+
+    .numbers-section {
+        padding: 35px 15px;
+    }
+
+    .footer-inner {
+        gap: 20px;
+    }
+
+    .footer-links {
+        gap: 12px;
+    }
+}
+
+/* Очень маленькие экраны */
+@media (max-width: 360px) {
+    .container {
+        width: calc(100% - 24px);
+    }
+
+    .hero-content {
+        padding: 18px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .filter-box {
+        grid-template-columns: 1fr;
+    }
+}
